@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funny Photo Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Funny Photo <span class="highlight">Generator</span> 🤪</h1>
+        <p class="subtitle">Upload a photo to see a hilarious version!</p>
+
+        <div class="upload-area" id="uploadArea">
+            <input type="file" id="imageInput" accept="image/*" />
+            
+            <div id="previewContainer" class="hidden">
+                <img id="originalImage" style="display:none;" />
+                <canvas id="outputCanvas"></canvas>
+            </div>
+            
+            <label for="imageInput" class="upload-btn" id="uploadBtnLabel">
+                <span class="btn-icon">📁</span> Choose a Photo
+            </label>
+        </div>
+
+        <div class="controls hidden" id="controls">
+            <button id="generateBtn" class="primary-btn">
+                <span class="btn-text">Generate Funny Filter</span> 🪄
+            </button>
+
+            <div class="stickers-panel" id="stickersPanel">
+                <p>...Or Add Funny Templates! (Drag to move)</p>
+                <div class="sticker-buttons">
+                    <button class="sticker-btn" data-sticker="mustache">Mustache 👨🏻</button>
+                    <button class="sticker-btn" data-sticker="rabbitEars">Rabbit Ears 🐰</button>
+                    <button class="sticker-btn" data-sticker="glasses">Glasses 🕶️</button>
+                    <button class="sticker-btn" data-sticker="clownNose">Clown Nose 🤡</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="result-area hidden" id="resultArea">
+            <p class="funny-message" id="funnyMessage">😂 Ha Ha! You look so funny!</p>
+            <button id="downloadBtn" class="secondary-btn">Download Image 📥</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
